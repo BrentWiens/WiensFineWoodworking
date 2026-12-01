@@ -556,15 +556,15 @@ export const PROJECTS: Project[] = [
   {
     slug: 'tissue-box-cover',
     title: 'Hidden in Plain Sight',
-    kind: 'Walnut and White Oak Tissue Box Covers',
+    kind: 'Hardwood Tissue Box Covers',
     category: 'small-work',
-    images: ['kleenex-1.jpg', 'kleenex-2.jpg'],
-    woods: ['Walnut', 'White Oak'],
+    images: ['tissue-box-covers.jpg'],
+    woods: ['White Oak', 'Manitoba Maple', 'Ipe', 'Walnut', 'Cherry', 'Brass'],
     description:
-      'Solid wood tissue box covers — one in walnut with through dovetails, and a set in white oak with walnut-pinned corners.',
+      'A batch of solid wood tissue box covers in white oak, Manitoba maple, ipe, walnut and cherry, dovetailed or pinned at the corners, with brass accents.',
     story: [
       'A tissue box sits out in nearly every room and never looks good. These covers slip over it and turn it into something worth leaving on the counter.',
-      'The walnut cover is joined with through dovetails at each corner. The white oak covers are pinned with walnut dowels, shown in both a natural finish and a weathered grey. Rounded top edges and a smooth oval opening finish them off.',
+      'This batch runs across the lumber rack, from pale white oak and streaky Manitoba maple to warm cherry, rich walnut and dark dense ipe. Most are joined with through dovetails at each corner; the white oak covers are pinned instead, and brass strips adds a fine accent to the ipe. Every one has softly rounded top edges and a smooth oval opening.',
     ],
   },
   {
